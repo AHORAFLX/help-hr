@@ -1,63 +1,58 @@
 # Versión 10.1
 
-Sebastian HR 10.1 facilita la consulta de vacaciones y permisos del equipo y amplía las opciones de notificación y acceso. También incorpora nuevas consultas y gestiones en la WebAPI, y corrige aspectos del control horario, las jornadas y las nóminas.
+Sebastian HR 10.1 amplía lo que puedes consultar con el asistente y las posibilidades de la WebAPI. También mejora las notificaciones, el acceso y la gestión diaria de ausencias y fichajes, y corrige cálculos de jornadas y nóminas.
 
 ## Lo más destacado
 
 ### Vacaciones y permisos del equipo
 
-Pregunta al asistente por las vacaciones y los permisos de tu equipo y de las personas a tu cargo. Para estas últimas, consulta también el motivo y el saldo; para tus compañeros, verás las solicitudes aceptadas y las que siguen pendientes.
+Consulta con el asistente las vacaciones y los permisos de las personas a tu cargo y de tu equipo. Para quienes tienes a cargo, puedes ver el motivo y el saldo; para tus compañeros, las solicitudes aceptadas y pendientes.
 
 [Más información: gestión de vacaciones](../ausencias-y-vacaciones/gestion-de-vacaciones.es.md)
 
 ## Otras novedades
 
-### Ausencias y fichajes
+### Ausencias y control horario
 
-- **Ausencias no planificadas:** los procesos quedan limitados a los gestores y a los empleados seleccionados que tienen permiso para verlos. [Más información](../ausencias-y-vacaciones/restricciones-de-ausencias.es.md)
-- **Resumen mensual:** identifica los días en los que se generó automáticamente una hora de salida. [Más información](../informes/informes-de-control-horario.es.md)
+- **Ausencias no planificadas:** sus procesos quedan restringidos a gestores y a los empleados seleccionados que tengan permiso para verlas.
+- **Resumen mensual:** señala los días en que el fichaje de salida se generó automáticamente.
 
-### Notificaciones y mensajes
+### Acceso y seguridad
+
+- **Usuarios de puntos de acceso:** la WebAPI permite gestionarlos con permisos limitados. [Más información](../fichajes-y-jornadas/donde-fichan-los-empleados/punto-de-acceso.es.md)
+- **Acceso con QR:** el inicio de sesión de empleados es más seguro y ya no depende de terminales Kapri.
+
+### Aplicación y comunicación
 
 - **Notificaciones push:** la aplicación incorpora notificaciones push con las personalizaciones necesarias. [Más información](../documentos-y-comunicacion/configuracion-de-notificaciones.es.md)
-- **Noticias:** al leer un mensaje en la aplicación, su notificación también queda marcada como leída.
-
-### Plataforma y acceso
-
+- **Noticias:** al leer un mensaje en la aplicación, su notificación también queda marcada como leída. [Más información](../documentos-y-comunicacion/configuracion-de-notificaciones.es.md)
 - **Página de mantenimiento:** ofrece temas y juegos estacionales, y permite a los administradores configurar las temporadas.
-- **Acceso con códigos QR:** el acceso mediante códigos QR de empleados es más seguro y ya no depende de terminales Kapri. [Más información](../fichajes-y-jornadas/donde-fichan-los-empleados/punto-de-acceso.es.md)
 
-### WebAPI: cumplimiento y asistencia
+### Asistentes y cumplimiento
 
-- **Teletrabajo:** consulta mediante la WebAPI el cumplimiento de las reglas por empleado y mes. [Más información](../integraciones/web-api.es.md)
-- **Asistentes de IA:** pueden identificar quién debía fichar y no lo hizo. [Más información](../integraciones/web-api.es.md)
+- **Teletrabajo:** la WebAPI permite consultar el cumplimiento de las reglas por empleado y mes. [Más información](../integraciones/web-api.es.md)
+- **Fichajes pendientes:** los asistentes de IA pueden identificar quién debía fichar y no lo hizo. [Más información](../integraciones/web-api.es.md)
 
-### WebAPI: opciones y usuarios
+### WebAPI: noticias y opciones
 
-- **Opciones disponibles:** las aplicaciones pueden consultar mediante la WebAPI qué opciones tienen disponibles. [Más información](../integraciones/web-api.es.md)
-- **Usuarios de puntos de acceso:** gestiona mediante la WebAPI usuarios con permisos limitados. [Más información](../integraciones/web-api.es.md)
+- **Opciones de la aplicación:** la WebAPI permite consultar qué opciones están disponibles. [Más información](../integraciones/web-api.es.md)
+- **Imágenes en noticias y sugerencias:** puedes añadirlas al crear o actualizar esos contenidos mediante la WebAPI. [Más información](../integraciones/web-api.es.md)
 
-### WebAPI: jornada y documentación
+### WebAPI: datos y fichajes
 
-- **Resumen anual de jornada:** ofrece los mismos datos que el resumen de Sebastian HR. [Más información](../integraciones/web-api.es.md)
-- **Inserción de fichajes:** al insertar fichajes mediante la WebAPI, el servidor gestiona su cancelación cuando corresponde. [Más información](../integraciones/web-api.es.md)
-- **Documentación:** describe las ausencias no planificadas y los parámetros de MCP. [Más información](../integraciones/web-api.es.md)
+- **Resumen anual de jornada:** la WebAPI ofrece los mismos datos que Sebastian HR. [Más información](../integraciones/web-api.es.md)
+- **Inserción de fichajes:** el servidor cancela la operación cuando corresponde. [Más información](../integraciones/web-api.es.md)
+- **Documentación:** incluye información sobre ausencias no planificadas y parámetros de MCP. [Más información](../integraciones/web-api.es.md)
 
 ## Correcciones
 
 ??? note "Ver las correcciones de esta versión"
 
-    - **Aprobaciones:** se corrigen la actualización de datos personales, la gestión masiva, la asignación de responsables y la aprobación de solicitudes y cambios de fichaje.
-    - **Ausencias:** vuelven a funcionar correctamente los adjuntos, los permisos de borrado, las compensaciones de horas y los cálculos de vacaciones.
-    - **Contratos y empleados:** se conservan las fechas de fin, se mantiene correctamente el estado del empleado y vuelve a funcionar la visibilidad según los permisos.
-    - **Fichajes:** se corrigen el redondeo, los turnos, las horas nocturnas y extra, la localización, los bloqueos, las cargas y los cambios de jornada; también vuelven a funcionar las importaciones y las integraciones.
-    - **Jornadas y horas:** vuelven a calcularse correctamente los límites, las horas extra, los días de standby y los balances; también se corrigen los traspasos y las bolsas de horas.
-    - **Nóminas:** se corrigen la limpieza de datos, los balances, los finiquitos, el cálculo de horas, los embargos, los suplementos y la valoración de ausencias.
-    - **Planificación:** vuelven a aplicarse correctamente los descansos, los días libres y especiales, los días de la semana y los turnos que cruzan la medianoche.
-    - **Documentos, informes y plataforma:** se corrigen la eliminación de recibos, las semanas ISO, la validación de NIE, las traducciones, las listas de días y la visualización de coordenadas.
-    - **WebAPI:** vuelven a respetarse la privacidad de los equipos y la consulta anual de incumplimientos de ubicación en SQL Server 2016. [Más información](../integraciones/web-api.es.md)
-
-## Obsoleto
-
-- Se retira el botón «Recalcular precios», porque la acción ya no estaba disponible; no se indica una alternativa.
-- Se retira del balance el botón «Modificación masiva de horas»; no se indica una alternativa.
+    - **Aprobaciones:** se corrigen la actualización de datos, la gestión masiva, la asignación de responsables, los tipos de solicitud y la aprobación de fichajes y pasos sin validador.
+    - **Ausencias y vacaciones:** vuelven a funcionar la gestión de documentos adjuntos, la aprobación con justificantes, los permisos de borrado, las compensaciones y el cálculo del derecho anual.
+    - **Empleados y contratos:** se conservan las fechas de fin, se mantiene correctamente el estado del empleado y se muestran los empleados según los permisos de acceso.
+    - **Fichajes:** se corrigen el redondeo, las restricciones de IP y ubicación, las horas nocturnas y extra, la asignación de turnos, los balances, las importaciones y la pérdida de registros.
+    - **Jornadas y planificación:** se corrigen los límites semanales, los cálculos con varios contratos, las horas extra, los días de standby, los balances y la validación de turnos y descansos.
+    - **Nóminas:** se corrigen la limpieza de datos, los balances y compensaciones, los finiquitos, las horas extra, los embargos, los suplementos y la valoración de jornadas y ausencias.
+    - **Informes, gastos e importaciones:** vuelven a funcionar la eliminación de documentos asociados, las fechas ISO, la validación de NIE y los periodos de fin de año.
+    - **Integraciones y plataforma:** se corrigen la lectura de identificadores y motivos con comillas, las traducciones, las listas de días y la visualización de coordenadas.
