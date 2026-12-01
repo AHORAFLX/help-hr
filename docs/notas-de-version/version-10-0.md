@@ -76,6 +76,12 @@ Sebastian HR funciona ahora sobre Flexygo 10. Esta actualización renueva, entre
 - **Noticias:** las integraciones pueden marcar una noticia como leída y consultar su estado de lectura. [Más información](../integraciones/web-api.es.md)
 - **Permisos de procesos:** las llamadas a procesos requieren la colección y aplican los permisos del usuario. [Más información](../integraciones/web-api.es.md)
 
+### En actualizaciones posteriores
+
+- **Ausencias:** Consulta con el asistente las vacaciones y los permisos de tu equipo y de las personas a tu cargo.
+- **WebAPI:** La documentación de la Web API incluye información sobre ausencias no planificadas y parámetros de MCP.
+- **WebAPI:** Los asistentes de IA pueden identificar quién tenía que fichar y no lo hizo.
+
 ## Correcciones
 
 ??? note "Ver las correcciones de esta versión"
@@ -90,3 +96,8 @@ Sebastian HR funciona ahora sobre Flexygo 10. Esta actualización renueva, entre
     - **Instalación e integraciones:** funcionan las importaciones de Excel y las conexiones con AHORA ERP y el Canal de Denuncias; los paquetes ya no incluyen documentos subidos.
     - **Contratos y nóminas:** la lista de contratos muestra correctamente todos los salarios.
     - **WebAPI y traducciones:** se corrigen los datos de las sugerencias y las traducciones de tipos de solicitud y fichaje.
+    - **Ausencias:** Al eliminar una solicitud o días de ausencia, también se eliminan sus documentos asociados.
+    - **Empleados:** La fecha de fin de un contrato ya no queda vacía al modificarlo.
+    - **Fichajes:** El teclado numérico del punto de acceso ya no abre el teclado en pantalla de la tablet.
+    - **Fichajes:** Los fichajes de entrada anteriores al turno y fuera de la tolerancia ya no se redondean al cuarto superior cuando corresponde aplicar el redondeo del turno.
+    - **Fichajes:** Puedes enviar a la bolsa las horas extra validadas aunque el convenio no las calcule.
