@@ -101,3 +101,4 @@ Sebastian HR funciona ahora sobre Flexygo 10. Esta actualización renueva, entre
     - **Fichajes:** El teclado numérico del punto de acceso ya no abre el teclado en pantalla de la tablet.
     - **Fichajes:** Los fichajes de entrada anteriores al turno y fuera de la tolerancia ya no se redondean al cuarto superior cuando corresponde aplicar el redondeo del turno.
     - **Fichajes:** Puedes enviar a la bolsa las horas extra validadas aunque el convenio no las calcule.
+    - **Informes:** Los informes cuentan solo las horas extra validadas y muestran las horas fichadas reales.
