@@ -16,8 +16,8 @@ El servidor de base de datos SQL debe estar preparado para manejar una carga sig
 
 | Requisito | Especificación |
 | --- | --- |
-| Sistema operativo | Windows Sever 2016 Standard o superior. |
-| Versión de SQL | Estándar o Enterprise, 2016 o superior. |
+| Sistema operativo | Windows Server 2016 Standard o superior. |
+| Versión de SQL | Estándar o Enterprise, 2017 o superior. |
 | Memoria RAM | 24 GB. |
 | Procesador | 6 u 8 núcleos (cores) para garantizar la capacidad de respuesta. |
 | Espacio de disco | 500 GB iniciales, dependiendo del tamaño de la base de datos. Este espacio puede ampliarse en función del crecimiento del sistema. |
@@ -28,7 +28,7 @@ El servidor encargado de gestionar las solicitudes de los usuarios y alojar el s
 
 | Requisito | Especificación |
 | --- | --- |
-| Sistema operativo | Windows Sever 2016 Standard o superior. |
+| Sistema operativo | Windows Server 2016 Standard o superior. |
 | Memoria RAM | 20 GB. |
 | Procesador | 6 núcleos (cores). |
 | Espacio de disco | 500 GB. Si se manejan numerosos documentos, imágenes u otros archivos, será necesario planificar ampliaciones en el almacenamiento. |
