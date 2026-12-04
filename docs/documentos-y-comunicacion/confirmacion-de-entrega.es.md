@@ -1,5 +1,13 @@
 # Confirmación de entrega de documentos
 
+!!! info "Novedad en la versión 10.1"
+
+    Al subir documentos personales vinculados a empleados, puedes activar **Request read confirmation** en **Link selected to employees** o en **Upload PDF** del **Intelligent PDF Splitter**. Cada documento se envía para firmar o para confirmar su lectura, pero no para ambas cosas.
+
+    Los empleados confirman cada documento con un clic y consultan su estado y la fecha y hora de confirmación. Ven los documentos pendientes en **My folder** y en su área personal. RR. HH. y Administración pueden consultar **Read confirmations** en **Maintenance > Employee Documents**, filtrar los documentos pendientes o confirmados y exportar la lista. También pueden activar **Personal documents pending confirmation** en **Maintenance > Master Tables > Notification Settings** para avisar de los documentos pendientes al empleado y a los destinatarios elegidos. El aviso se envía tras los días configurados (7 por defecto) y está desactivado inicialmente.
+
+    ![Novedad en la versión 10.1](../docs_assets/images/confirmacion-de-entrega.es/personal-documents-read-confirmation.png)
+
 La funcionalidad de Confirmación de Entrega de Documentos permite a la empresa gestionar la entrega de información y documentos importantes a sus empleados, así como obtener una confirmación de que dicha información ha sido recibida y revisada por el empleado.
 
 ## Crear una publicación
