@@ -40,7 +40,7 @@ Los días laborables se configuran a nivel de tipo de ausencia:
 Los días laborables se determinan según el régimen del contrato:
 
 - **Días no laborables (NoLaborDays)**: Configurado en el régimen del contrato, indica qué días de la semana NO son laborables mediante números separados por "|" (1=Lunes, 2=Martes... 7=Domingo). Por ejemplo, "6|7" excluye sábados y domingos.
-- **Festivos**: Se excluyen automáticamente según el calendario configurado en la oficina del contrato prioritario.
+- **Festivos**: Se excluyen automáticamente según el calendario configurado en la oficina que tiene el contrato prioritario ese día. Si el empleado ha cambiado de oficina, cada día cuenta con los festivos de su oficina (ver [Cambio de oficina del contrato](../contratos-y-convenios/cambio-de-oficina-del-contrato.md)).
 
 !!! example "Ejemplo"
     Un régimen con "sábado|domingo" en días no laborables contará de lunes a viernes como días laborables (5 días), excluyendo sábados, domingos y festivos.

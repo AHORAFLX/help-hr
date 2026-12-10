@@ -70,7 +70,7 @@ Se abrirá una pantalla con diferentes secciones organizadas por categorías:
 
 ## Casos de uso comunes
 
-- **Cambio de ubicación**: Trasladar varios empleados a una nueva oficina
+- **Cambio de ubicación**: Cambiar la ubicación de la oficina de varios empleados. Para trasladarlos a otra oficina en el modo PRO, cambia la oficina de sus contratos (ver [Cambio de oficina del contrato](../contratos-y-convenios/cambio-de-oficina-del-contrato.md))
 - **Reorganización departamental**: Reasignar empleados a diferentes departamentos o áreas
 - **Actualización de políticas de fichaje**: Aplicar nuevas configuraciones de marcado o control de presencia
 - **Cambio de responsable**: Asignar un nuevo supervisor a un equipo completo
