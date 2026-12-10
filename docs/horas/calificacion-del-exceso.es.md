@@ -3,6 +3,16 @@ title: Calificación del exceso de jornada
 ---
 # Calificación del exceso de jornada <span class="fh-version-tag hr-pro-mode" title="Disponible en modo pro">Pro</span>
 
+!!! info "Novedad en la versión 10.1"
+
+    Ahora puedes revisar los excesos en **Gestión de horas extras**: la lista muestra el turno, el fichaje real, el estado y quién y cuándo calificó cada exceso. Filtra por estado, destino, equipo, periodo o empleado, consulta los totales de los resultados y califica los pendientes desde **Acciones > Calificar como**. Cada exceso incluye un historial de cambios. Una vez calificado, no se puede editar ni borrar. Para descartarlo, usa **Desvalidar** y **No reconocer**, e indica un motivo.
+
+    En modo PRO, cada responsable solo ve y califica a los empleados de su control de acceso. En **Mantenimiento > Registros de tiempo** también puedes configurar el contador, el máximo mensual de horas extra y los motivos para los excesos no reconocidos.
+
+    ![Novedad en la versión 10.1](../docs_assets/images/calificacion-del-exceso.es/calificacion-del-exceso.png)
+
+    ![Novedad en la versión 10.1](../docs_assets/images/calificacion-del-exceso.es/revision-del-exceso.png)
+
 Cuando un empleado trabaja más tiempo del que marca su horario, ese tiempo de más es un **exceso de jornada**. Hasta ahora Sebastian HR lo convertía directamente en horas extra y el contrato decidía a dónde iban: al balance para pagarlas o a la bolsa de horas.
 
 Pero no todo exceso es una hora extra. Puede ser una hora extra que se paga, una hora extra que se compensa con descanso, tiempo ordinario que se recupera otro día o, simplemente, tiempo que no es trabajo (alguien que llegó antes sin que nadie se lo pidiera, un olvido al fichar la salida...).
