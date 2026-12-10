@@ -7,6 +7,9 @@ La base del cálculo de horas extras será la diferencia entre las horas planifi
 
 Recordar que el tiempo de trabajo computable incluye tanto el tiempo fichado por el empleado como el tiempo de ausencias de tipo computable que pueda tener el empleado en esa fecha.
 
+!!! info "Calificación del exceso de jornada"
+    Si el convenio tiene activado **Calificar el exceso**, el tiempo extra no va directamente al balance o a la bolsa según el contrato: nace pendiente y un responsable decide qué es y a dónde va (pago, descanso, a compensar o no reconocido). Lo explica [Calificación del exceso de jornada](calificacion-del-exceso.es.md).
+
 ## Horas extras vs. horas complementarias
 
 Las horas extra solo pueden hacerlas los trabajadores a jornada completa.

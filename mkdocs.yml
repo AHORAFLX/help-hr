@@ -67,6 +67,7 @@ nav:
       - turnos-y-planificacion/reasignacion-automatica-de-turnos.md
   - Horas extra, contadores y bolsa:
       - horas/gestion-de-tiempo-extra.md
+      - horas/calificacion-del-exceso.md
       - horas/bolsa-de-horas.md
       - horas/contadores-de-horas.md
       - horas/horas-de-vacaciones.md
