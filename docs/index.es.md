@@ -132,6 +132,12 @@ Documentos de los empleados, firma, publicaciones y notificaciones.
 - [Confirmación de entrega de documentos](documentos-y-comunicacion/confirmacion-de-entrega.es.md)
 - [Configuración de notificaciones](documentos-y-comunicacion/configuracion-de-notificaciones.es.md)
 
+## Reservas, viajes y gastos
+
+Organización de los viajes de trabajo de los empleados.
+
+- [Gestión de viajes](reservas-viajes-y-gastos/gestion-de-viajes.es.md)
+
 ## Informes
 
 - [Catálogo de informes](informes/catalogo-de-informes.es.md)

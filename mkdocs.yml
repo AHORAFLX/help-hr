@@ -95,6 +95,8 @@ nav:
       - documentos-y-comunicacion/confirmacion-de-entrega.md
       - documentos-y-comunicacion/confirmacion-de-lectura-de-documentos-personales.md
       - documentos-y-comunicacion/configuracion-de-notificaciones.md
+  - Reservas, viajes y gastos:
+      - reservas-viajes-y-gastos/gestion-de-viajes.md
   - Informes:
       - informes/catalogo-de-informes.md
       - informes/informes-de-personal-y-contratos.md
