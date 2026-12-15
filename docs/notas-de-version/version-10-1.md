@@ -1,32 +1,32 @@
 # Versión 10.1
 
-Sebastian HR 10.1 mejora el seguimiento de documentos, las horas extra y la gestión de jornadas. También amplía las opciones de acceso y de la WebAPI, y corrige incidencias en fichajes, ausencias, nóminas y planificación.
+Sebastian HR 10.1 refuerza la gestión de documentos y horas extra, con nuevas opciones para confirmar lecturas, consultar resúmenes y calificar excesos de jornada. También incorpora mejoras en contratos, fichajes, notificaciones y WebAPI, además de corregir distintos cálculos y procesos.
 
 ## Lo más destacado
 
 ### Confirmación de documentos
 
-Pide a los empleados que confirmen la lectura o recepción de sus documentos y consulta quién lo ha hecho y quién tiene confirmaciones pendientes. Puedes filtrar y exportar el estado, y enviar recordatorios; cada documento se destina a firmar o a confirmar su lectura, pero no a ambas cosas.
+Pide a los empleados que confirmen la recepción y lectura de sus documentos, y consulta quién lo ha hecho y quién tiene tareas pendientes. Puedes filtrar y exportar el estado, y enviar avisos para recordarlo. Cada documento se envía para firmar o para confirmar su lectura, no para ambas cosas.
 
 ![Confirmación de documentos](../docs_assets/images/notas-de-version/version-10-1/personal-documents-read-confirmation.png)
 
-[Más información: confirmación de documentos](../documentos-y-comunicacion/confirmacion-de-entrega.es.md)
+[Más información: confirmación de entrega](../documentos-y-comunicacion/confirmacion-de-entrega.es.md)
 
-### Resumen de horas extra
+### Resumen mensual de horas extra
 
-Consulta el detalle mensual de las horas extra y descarga un PDF con turnos, fichajes, calificaciones, firmas y el acumulado anual frente al límite del convenio. RR. HH. y los responsables también pueden generar informes para varios empleados desde Fichajes o Empleados.
+Consulta y descarga un PDF con el detalle diario de las horas extra, los turnos, los fichajes y su calificación, además del acumulado anual frente al tope del convenio y las firmas. Puedes generar informes para varios empleados; el resumen también admite nombres de empleados y convenios largos.
 
-![Resumen de horas extra](../docs_assets/images/notas-de-version/version-10-1/horas-extra-del-empleado.png)
+![Resumen mensual de horas extra](../docs_assets/images/notas-de-version/version-10-1/horas-extra-del-empleado.png)
 
-[Más información: gestión de tiempo extra](../horas/gestion-de-tiempo-extra.es.md)
+[Más información: resumen de horas extra](../horas/MonthlyOvertimeSummary.md)
 
-### Calificación del exceso de jornada
+### Calificación de excesos
 
-Gestiona desde una lista los excesos de jornada pendientes y decide si se pagan, se compensan con descanso o se asignan a un contador. Configura los criterios por convenio; si queda algún exceso pendiente, no se puede calcular la nómina hasta resolverlo o indicar el motivo para no reconocerlo.
+Revisa los excesos de jornada pendientes desde una lista y decide si se pagan, se compensan con descanso o se asignan a un contador. Configura los criterios por convenio; si quedan excesos pendientes, no se calcula la nómina. Para no reconocer uno, indica el motivo.
 
-![Calificación del exceso de jornada](../docs_assets/images/notas-de-version/version-10-1/calificacion-del-exceso.png)
+![Calificación de excesos](../docs_assets/images/notas-de-version/version-10-1/calificacion-del-exceso.png)
 
-![Calificación del exceso de jornada](../docs_assets/images/notas-de-version/version-10-1/revision-del-exceso.png)
+![Calificación de excesos](../docs_assets/images/notas-de-version/version-10-1/revision-del-exceso.png)
 
 [Más información: calificación del exceso](../horas/calificacion-del-exceso.es.md)
 
@@ -34,57 +34,49 @@ Gestiona desde una lista los excesos de jornada pendientes y decide si se pagan,
 
 ### Contratos y nóminas
 
-- **Cambios de oficina:** registra en el contrato una oficina nueva desde la fecha que elijas; los cálculos y jornadas se ajustan a la oficina vigente. [Más información](contratos-y-convenios/cambio-de-oficina-del-contrato.es) [Más información](../contratos-y-convenios/cambio-de-oficina-del-contrato.es.md)
-- **Fechas de nómina:** los ajustes de nómina y los periodos de turno proponen ahora la fecha correcta.
+- **Cambios de oficina:** registra desde qué fecha se aplica una nueva oficina al contrato y consulta el historial; los cálculos y jornadas usan la oficina vigente. [Más información](../contratos-y-convenios/cambio-de-oficina-del-contrato.es.md)
+- **Fechas de nómina:** los nuevos ajustes de nómina y periodos de turno proponen la fecha correcta. [Más información](../nominas/ajustes-de-nomina.es.md)
 
-### Administración y plataforma
+### Fichajes y control horario
+
+- **Validaciones al fichar:** la app comprueba los permisos, la IP y la secuencia de los fichajes, y permite consultar las incidencias de los empleados. [Más información](../fichajes-y-jornadas/gestion-de-fichajes-y-jornadas/incidencias-en-el-dashboard.es.md)
+- **Salidas automáticas:** el resumen mensual señala los días en que la salida se generó automáticamente. [Más información](../fichajes-y-jornadas/gestion-de-fichajes-y-jornadas/cierre-automatico-de-fichajes-pendientes.es.md)
+
+### Acceso y ausencias
+
+- **Acceso con QR:** inicia sesión con un código QR más seguro incluido en el correo de confirmación, sin depender de terminales Kapri. [Más información](../fichajes-y-jornadas/donde-fichan-los-empleados/terminales-kapri.es.md)
+- **Ausencias no planificadas:** solo los gestores pueden usar estas opciones, y se aplican a los empleados seleccionados que tienen permiso para ver. [Más información](../ausencias-y-vacaciones/restricciones-de-ausencias.es.md)
+
+### Comunicación y notificaciones
+
+- **Notificaciones push:** la aplicación puede enviar notificaciones push a los dispositivos. [Más información](../documentos-y-comunicacion/configuracion-de-notificaciones.es.md)
+- **Mensajes leídos:** al leer un mensaje en la aplicación, su notificación también queda marcada como leída.
+- **Solicitudes aceptadas:** sus notificaciones abren la solicitud correspondiente en lugar del chatter.
+
+### Herramientas y mantenimiento
 
 - **Datos de prueba:** el asistente puede generar noticias, cursos, documentación interna y sugerencias.
-- **Página de mantenimiento:** muestra juegos estacionales en el idioma de cada usuario y permite configurar las temporadas.
-
-### Acceso y notificaciones
-
-- **Inicio de sesión:** accede con un código QR más seguro, incluido en el correo de confirmación y sin depender de terminales Kapri.
-- **Notificaciones push:** la aplicación puede enviar notificaciones a los dispositivos.
-- **Lectura de noticias:** al leer un mensaje en la aplicación, su notificación también queda marcada como leída.
-- **Solicitudes aceptadas:** sus notificaciones abren la solicitud en lugar del chatter.
-
-### Fichajes y jornadas
-
-- **Validaciones de fichaje:** la aplicación comprueba permisos, IP y secuencia, y permite consultar incidencias de empleados.
-- **Resumen mensual:** identifica los días en que la hora de salida se generó automáticamente.
-
-### Ausencias y WebAPI
-
-- **Ausencias no planificadas:** sus opciones son solo para gestores y se aplican a los empleados seleccionados que pueden ver.
-- **Documentos de ausencias:** adjunta documentos a las ausencias y consulta parte de su configuración mediante la WebAPI. [Más información](../integraciones/web-api.es.md)
+- **Página de mantenimiento:** ofrece juegos estacionales en el idioma de cada usuario y permite configurar las temporadas.
 
 ### WebAPI
 
-- **Teletrabajo:** consulta el cumplimiento mensual de las reglas por empleado. [Más información](../integraciones/web-api.es.md)
-- **Opciones de la aplicación:** consulta mediante la WebAPI qué opciones están disponibles. [Más información](../integraciones/web-api.es.md)
-- **Usuarios de puntos de acceso:** gestiónalos con permisos limitados mediante la WebAPI. [Más información](../integraciones/web-api.es.md)
-- **Búsquedas y datos:** busca clientes sin distinguir mayúsculas ni tildes; al crear o actualizar gastos se aplican las reglas de sus formularios. [Más información](../integraciones/web-api.es.md)
-- **Noticias e informes:** añade imágenes a noticias y sugerencias, consulta el resumen anual de jornada y recibe el estado de mantenimiento de Sebastian HR. [Más información](../integraciones/web-api.es.md)
-- **Fichajes:** el servidor cancela la inserción cuando corresponde. [Más información](../integraciones/web-api.es.md)
+- **Ausencias y teletrabajo:** permite adjuntar documentos a las ausencias, consultar parte de su configuración y ver el cumplimiento mensual de las reglas de teletrabajo por empleado. [Más información](../integraciones/web-api.es.md)
+- **Opciones y puntos de acceso:** permite consultar las opciones disponibles para la aplicación y gestionar usuarios de puntos de acceso con permisos limitados. [Más información](../integraciones/web-api.es.md)
+- **Búsqueda y formularios:** busca clientes por fragmentos de texto sin distinguir mayúsculas ni tildes, y aplica las reglas de los formularios al crear o actualizar gastos. [Más información](../integraciones/web-api.es.md)
+- **Noticias y sugerencias:** permite añadir imágenes al crearlas o actualizarlas; también informa si Sebastian HR está en mantenimiento. [Más información](../integraciones/web-api.es.md)
+- **Jornadas y fichajes:** el resumen anual de jornada ofrece los mismos datos que Sebastian HR, y el servidor cancela la inserción de fichajes cuando corresponde. [Más información](../integraciones/web-api.es.md)
 
 ## Correcciones
 
 ??? note "Ver las correcciones de esta versión"
 
-    - **Aprobaciones:** las solicitudes actualizan solo los datos solicitados, se asignan a los responsables correctos y se validan bien, también en operaciones masivas y casos sin validadores.
-    - **Ausencias y vacaciones:** se corrigen las cancelaciones, los documentos adjuntos, la aprobación con justificantes, las comprobaciones al borrar y los cálculos de días y compensaciones.
-    - **Contratos y empleados:** vuelven a mostrarse los datos contractuales por periodo y se corrigen las fechas, la visibilidad, las sugerencias de usuario y la selección de contrato.
-    - **Despliegue, importación y plataforma:** se corrigen la actualización, las importaciones de Excel, las listas de días, las vistas y la visualización de traducciones.
-    - **Fichajes:** vuelven a funcionar la asignación de turnos, las restricciones, el cálculo de horas y la carga masiva; también se evitan pérdidas de registros y recargas inesperadas.
-    - **Gastos e integraciones:** las líneas respetan las reglas de gasto, se eliminan los documentos de recibos borrados y se gestionan correctamente identificadores y motivos con comillas.
-    - **Informes:** se solicita el mes antes de generar informes de localización y se corrigen las semanas ISO de fin de año y la validación de NIE.
-    - **Jornadas y planificación:** se corrigen los cálculos de turnos, guardias, horas nocturnas y horas extra, además de los balances, validaciones, descansos y reglas que cruzan la medianoche.
-    - **Notificaciones y nóminas:** se corrige el envío a todos los responsables y el tratamiento de balances, horas extra, ausencias, embargos, finiquitos y nóminas complementarias.
-    - **WebAPI:** se corrigen consultas de costes y recuentos, la visibilidad de vacaciones de equipos privados y la consulta de incumplimientos de ubicación en SQL Server 2016. [Más información](../integraciones/web-api.es.md)
-
-## Obsoleto
-
-- **Fichajes:** se retira el botón «Recalcular precios», cuya acción ya no estaba disponible.
-- **Navegación:** se eliminan pantallas y vistas que ya no se utilizan; no se indica una alternativa.
-- **Nóminas:** se retira del balance el botón «Modificación masiva de horas»; no se indica una alternativa.
+    - **Aprobaciones:** las solicitudes se asignan y validan correctamente; las acciones masivas respetan quién puede aprobarlas y los cambios de datos solo actualizan los campos solicitados.
+    - **Ausencias y vacaciones:** se corrigen las cancelaciones, los justificantes, la eliminación de documentos y los cálculos de compensaciones y días de vacaciones.
+    - **Empleados y contratos:** se corrigen la edición y selección de contratos, la visibilidad de empleados, los periodos contractuales y la importación de fechas desde Excel.
+    - **Fichajes:** vuelven a funcionar correctamente la asignación de turnos y días, las restricciones por IP y ubicación, los fichajes nocturnos, la carga masiva y el registro simultáneo.
+    - **Jornadas y planificación:** se corrigen los cálculos de turnos, incidencias, horas nocturnas y horas extra, así como los saldos, las guardias y la validación de días.
+    - **Nóminas:** se corrigen los cálculos de balances, horas extra, embargos y finiquitos, además de la generación de nóminas y el tratamiento de suplementos.
+    - **Gastos e importaciones:** los gastos respetan las reglas de cada tipo y, al eliminar un recibo, también se borran sus documentos; las importaciones de Excel conservan y leen correctamente los datos.
+    - **Informes y avisos:** se corrigen los periodos solicitados, las semanas de fin de año, la validación de documentos y el envío de notificaciones a todos los responsables indicados.
+    - **Plataforma:** se corrigen las traducciones, la visualización de textos y listas de días, y un error que podía detener la actualización.
+    - **WebAPI e integraciones:** se corrigen consultas, recuentos y datos de la WebAPI, la visibilidad de vacaciones de equipos privados y la gestión de identificadores y motivos con comillas.
