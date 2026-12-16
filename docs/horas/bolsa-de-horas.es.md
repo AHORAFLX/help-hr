@@ -9,11 +9,14 @@ El objetivo de las bolsas de horas es únicamente la liquidación de las horas a
 
 ## Generar bolsa de horas
 
-Para generar las bolsas de horas partimos del registro de tiempo extra. En el podemos activar el preset "Bolsa Pendiente" (1) y nos filtrará todos aquellos registros de tiempo extra de empleados que se gestionan vía bolsa de horas y todavía no tienen bolsa asignada.
+Para generar las bolsas de horas partimos de **Gestión de horas extras**, en el menú lateral. En ella podemos activar el preset "Bolsa pendiente" (1) y nos filtrará todos aquellos registros de tiempo extra validados con destino **Descanso** que todavía no tienen bolsa asignada. Descanso es el destino que reciben al validar los empleados que se gestionan vía bolsa de horas, y el que da un responsable al calificar un exceso como **Descanso**.
+
+!!! note "Manda el destino, no el contrato"
+    Una hora extra validada como **Pago** no va a la bolsa aunque el contrato del empleado sea de bolsa de horas: se paga en el balance del día. Y una validada como **Descanso** va a la bolsa aunque el contrato sea de balance diario. Lo explica [Calificación del exceso de jornada](calificacion-del-exceso.es.md#descanso-bolsa-de-horas).
 
 ![](../docs_assets/images/eD2s00uJNBa3CWreo4yNAZId69MWvUTwEg.png)
 
-Filtramos los registros que queramos pasar a bolsa de horas (2) y en Acciones (3) seleccionamos la opción "Generar Bolsa". El proceso agrupa las horas de cada empleado y le genera una bolsa de horas para cada uno de ellos.
+Filtramos los registros que queramos pasar a bolsa de horas (2) y en Acciones (3) seleccionamos la opción "Generar Bolsa de Horas". El proceso agrupa las horas de cada empleado y le genera una bolsa de horas para cada uno de ellos.
 
 ## Gestión de la bolsa de horas
 
@@ -105,3 +108,6 @@ El proceso de deshacer liquidación:
 
 1. **Elimina** los abonos de **nómina vinculados** (siempre y cuando no hayan sido asignados a una liquidación de nómina en cuyo caso no permitirá deshacer la liquidación de bolsa)
 2. **Resta** las **horas/días de descanso de** los totales de **vacaciones anuales** del empleado, si este proceso dejara este contador en negativo, el empleado deberá días a la empresa y el proceso de deshacer liquidación se ejecutaría normalmente.
+
+!!! note "Desvalidar una hora extra que ya está en una bolsa"
+    Una hora extra que ya está en una bolsa de horas no se puede desvalidar: la aplicación avisa con "No se puede desvalidar un registro que ya ha sido traspasado a una bolsa de horas.". Primero hay que quitar el registro de la bolsa.

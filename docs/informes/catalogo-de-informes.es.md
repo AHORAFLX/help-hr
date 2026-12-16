@@ -51,6 +51,7 @@ Algunos informes tienen una versión propia para cada modo (horas mensuales, cum
 | Contratos | [Periodos de prueba próximos a vencer](informes-de-personal-y-contratos.es.md#periodos-de-prueba-proximos-a-vencer) | PDF | <span class="fh-version-tag hr-pro-mode no-margin" title="Disponible en modo pro">Pro</span> |
 | Contratos | [Antigüedad del empleado](informes-de-personal-y-contratos.es.md#antiguedad-del-empleado) | Excel | <span class="fh-version-tag hr-pro-mode no-margin" title="Disponible en modo pro">Pro</span> |
 | Horas extra y banco de horas | [Registro de horas extras](informes-de-horas-extra-formacion-y-salud.es.md#registro-de-horas-extras) | Excel | <span class="fh-version-tag hr-pro-mode no-margin" title="Disponible en modo pro">Pro</span> |
+| Horas extra y banco de horas | [Resumen mensual de horas extra](informes-de-horas-extra-formacion-y-salud.es.md#resumen-mensual-de-horas-extra) | PDF | <span class="fh-version-tag hr-pro-mode no-margin" title="Disponible en modo pro">Pro</span> |
 | Horas extra y banco de horas | [Estado de bolsas de horas](informes-de-horas-extra-formacion-y-salud.es.md#estado-de-bolsas-de-horas) | Excel | <span class="fh-version-tag hr-pro-mode no-margin" title="Disponible en modo pro">Pro</span> |
 | Capacitación | [Cursos y asistentes](informes-de-horas-extra-formacion-y-salud.es.md#cursos-y-asistentes) | Excel | LITE y PRO |
 | Capacitación | [Historial de capacitación por empleado](informes-de-horas-extra-formacion-y-salud.es.md#historial-de-capacitacion-por-empleado) | PDF | LITE y PRO |

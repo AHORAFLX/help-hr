@@ -7,7 +7,7 @@ Informes de los grupos **Horas extra y banco de horas**, **Capacitación** y **S
 
 ## Registro de horas extras <span class="fh-version-tag hr-pro-mode" title="Disponible en modo pro">Pro</span> { #registro-de-horas-extras }
 
-Excel con las horas extra registradas en un periodo y su estado de validación. Más información sobre cómo se generan en [Gestión de tiempo extra](../horas/gestion-de-tiempo-extra.es.md).
+Excel con las horas extra registradas en un periodo y su estado. Más información sobre cómo se generan en [Gestión de tiempo extra](../horas/gestion-de-tiempo-extra.es.md).
 
 | Filtro | Descripción |
 | --- | --- |
@@ -19,12 +19,27 @@ Excel con las horas extra registradas en un periodo y su estado de validación. 
 | ID emp., Nombre completo, Código | Identificación del empleado. |
 | Empresa, Oficina | Organización del empleado. |
 | Fecha | Día de la jornada. |
-| Tipo de hora extra | Tipo de hora extra aplicado. |
+| Tipo de hora extra | **Extra** o, en los contratos a tiempo parcial, **Complementaria**. |
 | ¿Adicional? | Indica si son horas adicionales. |
 | Horas extra, Horas cómputo, Horas adicionales | Horas registradas, horas que computan y horas adicionales. |
-| Validado, Validado por, Fecha validación | Si las horas están validadas, quién las validó y cuándo. |
+| Estado, Validado por, Fecha validación | El estado de la hora extra (Generado, Solicitado, Validado, Rechazado o Anulado), quién la validó y cuándo. |
 
 La última fila muestra los totales.
+
+!!! tip "Desglose por calificación"
+    El Excel lista cada línea con su estado. Para ver, por empleado y mes, cuánto se calificó como Pago, Descanso o A compensar, cuánto no se reconoció y cuánto queda pendiente, usa el [Resumen mensual de horas extra](#resumen-mensual-de-horas-extra).
+
+## Resumen mensual de horas extra <span class="fh-version-tag hr-pro-mode" title="Disponible en modo pro">Pro</span> { #resumen-mensual-de-horas-extra }
+
+PDF con el resumen mensual de horas extra que pide el art. 35.5 del Estatuto de los Trabajadores, con una sección por empleado. Solo salen los empleados marcados que tienen exceso ese mes y que están en tu control de acceso. Lo pueden sacar los roles de administración y de Recursos Humanos.
+
+| Filtro | Descripción |
+| --- | --- |
+| Periodo | Obligatorio. Mes del resumen. |
+
+Cada sección incluye los datos de la empresa y del empleado, una fila por día con exceso y su calificación, los totales del mes, lo no reconocido con su motivo, el acumulado del año frente al **Máximo de horas extras anuales** del convenio y las firmas. Si en el mes no hay exceso, sale el mensaje "No hay horas extra en el mes seleccionado.".
+
+El contenido, y cómo lo saca el propio empleado o un responsable desde la jornada laboral, se explica en [Resumen mensual de horas extra](../horas/calificacion-del-exceso.es.md#resumen-mensual-de-horas-extra).
 
 ## Estado de bolsas de horas <span class="fh-version-tag hr-pro-mode" title="Disponible en modo pro">Pro</span> { #estado-de-bolsas-de-horas }
 

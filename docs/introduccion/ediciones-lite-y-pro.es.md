@@ -26,7 +26,7 @@ La versión completa, con todas las funcionalidades avanzadas para una gestión 
 Características avanzadas:
 
 - Todas las funcionalidades de LITE.
-- Gestión de Horas Extras
+- Gestión de Horas Extras y calificación del exceso de jornada
 - Gestión de Contratos
 - Prenóminas
 - Contadores de horas y Bolsa de horas

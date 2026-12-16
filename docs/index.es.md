@@ -88,6 +88,7 @@ Definición de turnos y descansos, y los distintos métodos para planificar a lo
 Cálculo del tiempo extra y seguimiento de horas en contadores y bolsa de horas.
 
 - [Gestión de tiempo extra](horas/gestion-de-tiempo-extra.es.md)
+- [Calificación del exceso de jornada](horas/calificacion-del-exceso.es.md)
 - [Bolsa de horas](horas/bolsa-de-horas.es.md)
 - [Contadores de horas](horas/contadores-de-horas.es.md)
 - [Horas de vacaciones](horas/horas-de-vacaciones.es.md)

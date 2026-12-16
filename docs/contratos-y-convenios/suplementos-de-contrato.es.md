@@ -42,7 +42,7 @@ Cálculo según el tipo de recurrencia:
 
     - Trabajar en horario nocturno.
 
-    - Realizar horas extras validadas.
+    - Realizar horas extras validadas (no cuentan las calificadas **A compensar**, que son tiempo ordinario).
 
     - Trabajar en días festivos.
 

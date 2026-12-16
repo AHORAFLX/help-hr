@@ -26,6 +26,11 @@ Cada hoja incluye:
 - **Firmas**: espacio para la firma del trabajador y para el sello y la firma de la empresa.
 - **Nota legal**: "Documento generado automáticamente según Art. 34.9 del Estatuto de los Trabajadores (RDL 8/2019). Datos sometidos a RGPD (UE) 2016/679. Conservar 4 años."
 
+!!! note "Quién puede sacarlo"
+    Lo sacan los roles de administración, de Recursos Humanos y de Manager, y solo de los empleados de su control de acceso; quien no está en ningún control de acceso, de todos. Además de desde la lista de empleados, se puede sacar desde la jornada laboral de un empleado, con `Informes > Libro de Registro de Horas de Trabajo`.
+
+    El empleado puede sacar el suyo desde su jornada laboral, con el mismo botón. Solo el suyo: nunca el de otro empleado.
+
 ## Trazabilidad de modificaciones de fichajes
 
 Excel con todas las altas, modificaciones y eliminaciones de fichajes hechas en un periodo. Demuestra que cualquier cambio en el registro queda identificado.

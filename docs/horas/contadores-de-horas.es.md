@@ -119,9 +119,23 @@ Para hacerlo iremos al turno en cuestión e indicaremos el tipo de contador que 
 
 Las líneas de contador se generarán en el momento que se VALIDE la jornada del empleado. Las líneas de contador quedan vinculadas a la jornada validada del empleado, en caso de deshacer la validación se eliminarán las líneas de contador asociadas a la jornada. Si el contador está cerrado no se podrá desvalidar la jornada del empleado.
 
+!!! note "Convenios que califican el exceso"
+    Si el convenio del empleado tiene **Calificar el exceso**, el tipo de contador con _Contar solo el exceso de trabajo_ deja de sumar el exceso del día: al contador solo llega lo que un responsable califica **A compensar** (ver el apartado siguiente). Así el mismo tiempo no se cuenta dos veces. Los tipos que cuentan todo el tiempo o solo el déficit no cambian.
+
 ![](../docs_assets/images/mA4wAcu_DD-Lmyc3j8KHZmmoz_jQkG7dxw.png)
 
 ![](../docs_assets/images/-k1lEghlMbp_31sVZkbP3MKMYdCxw5j-Uw.png)
+
+### Automatización por calificación del exceso
+
+En los convenios con **Calificar el exceso** y un **Contador del tiempo a compensar**, cada exceso que un responsable califica **A compensar** crea una línea en el contador del empleado de ese tipo. Si el empleado no tiene un contador abierto de ese tipo, la aplicación lo crea.
+
+- La línea lleva los **minutos reales** en horas (20 minutos son 0,33), sin el factor de las horas extra.
+- Su descripción es **Exceso de jornada a compensar**.
+- Queda enlazada con el exceso y con la jornada: si se desvalida el exceso o se deshace la validación del día, la línea se elimina.
+- Si el contador está cerrado, no se puede desvalidar el exceso: primero hay que activar el contador.
+
+Lo explica [Calificación del exceso de jornada](calificacion-del-exceso.es.md#a-compensar-contador-de-horas).
 
 ## Cambios de estado de contadores
 

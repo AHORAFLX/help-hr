@@ -56,20 +56,51 @@ Lo que cambia es **qué pasa después del cálculo**:
 | Tiempo que se recupera otro día | No existe como tal; los contadores del turno que solo cuentan el exceso suman todo el exceso | Se califica **a compensar** y va al contador que indica el convenio |
 | Nómina | Se calcula | No se calcula mientras haya excesos pendientes de calificar en el periodo |
 
-### Cambios que notarás aunque no actives la calificación
+## Si no activas la calificación
 
-Algunas mejoras afectan a todas las empresas que gestionan horas extra, activen o no la calificación:
+Sin **Calificar el exceso** en el convenio, el exceso se gestiona como hasta ahora:
 
-- **Cada hora extra validada guarda su destino.** **Validar** pasa a ser `Calificar como > Destino del contrato`: califica con el destino del contrato, pago si el contrato es de balance diario y descanso si es de bolsa de horas. Las horas extra que ya estaban validadas recibieron su destino automáticamente al actualizar, según su contrato.
-- **Rechazar pasa a llamarse No reconocer** y pide un motivo del catálogo. El comentario sigue disponible y es obligatorio si el motivo es **Otro**.
-- **Desvalidar** también devuelve a pendiente lo no reconocido, para poder corregir un error.
-- **Anular desaparece.** Para dejar sin efecto una decisión, se desvalida y se vuelve a calificar, o se marca con **No reconocer** y su motivo. Lo que se anuló antes se sigue viendo como **Anulado**.
-- **El pago y la bolsa siguen al destino**, no al contrato. Si a un empleado con bolsa de horas se le califica un exceso como pago, ese exceso se paga en el balance, y al revés.
-- **Si el día ya tiene balance**, al calificar o desvalidar un pago el balance de ese día se vuelve a generar solo. Si ese balance ya está en una nómina, la aplicación no deja hacer el cambio.
-- **Lo "a compensar" no cuenta como hora extra**: no entra en el tope anual, ni en las horas extra del Libro registro, del Excel de horas trabajadas y extras o de los totales de fichajes, ni genera el plus de horas extra de la nómina.
-- **La lista de gestión de horas extras** enseña el turno y el fichado de cada día, el tiempo en horas y minutos ("1h 38m"), el estado con su calificación, quién la decidió y cuándo, los totales de lo filtrado y el historial de cambios de cada línea. Ver [La lista de gestión de horas extras](#la-lista-de-gestion-de-horas-extras).
-- **Solo se edita o se borra lo pendiente.** Una línea ya calificada o no reconocida no se abre para editar: primero hay que desvalidarla.
-- **Cada responsable trabaja con su control de acceso.** En la lista solo salen los empleados que puede ver, y las acciones no cambian nada si algún registro marcado es de un empleado que no puede gestionar.
+- nace validado o pendiente, según la validación automática y el contrato;
+- se paga en el balance o va a la bolsa de horas, según el contrato;
+- la nómina no espera a que se califique nada.
+
+Lo que sí cambia es la pantalla: **Gestión de horas extras** es la misma para todas las empresas, con las mismas acciones, califique o no el convenio. No hay un ajuste para ocultar las acciones de la calificación.
+
+### A qué equivale cada botón de antes
+
+| Antes | Ahora | Qué hace |
+| --- | --- | --- |
+| Validar | `Acciones > Calificar como > Destino del contrato` | Lo mismo que **Validar**: valida con el destino del contrato, pago si es de balance diario y descanso si es de bolsa de horas. |
+| Rechazar | `Acciones > No reconocer` | Deja el exceso sin efecto. Ahora pide un motivo del catálogo; si ninguno encaja, elige **Otro** y escribe el comentario, como antes. |
+| Desvalidar | `Acciones > Desvalidar` | Lo mismo que antes. Además, devuelve a pendiente lo no reconocido. |
+| Anular | `Acciones > Desvalidar` y después `Acciones > No reconocer` | **Anular** ya no existe. Lo que se anuló antes se sigue viendo como **Anulado**. |
+| Generar Bolsa de Horas | `Acciones > Generar Bolsa de Horas` | Lo mismo que antes: pasa a una bolsa lo validado con destino Descanso, que es el que da **Destino del contrato** en los contratos de bolsa de horas. |
+
+**Pago**, **Descanso**, **A compensar** y **Repartir** son nuevos. No hace falta usarlos: sirven para dar a un exceso un destino distinto del que marca su contrato. **A compensar**, además, necesita un convenio con **Contador del tiempo a compensar**; sin él, avisa y no cambia nada.
+
+### Qué hacer para trabajar como hasta ahora
+
+1. Deja **Calificar el exceso** sin marcar en los convenios (`Mantenimiento > Contratos > Convenios colectivos`). Viene sin marcar.
+2. Deja la **Validación automática del registro de horas extra** como la tenías (`Mantenimiento > Parámetros > Configuración`, grupo **App**). Con ella activada, el exceso sigue naciendo validado, con el destino del contrato.
+3. En **Gestión de horas extras**, usa los botones de la tabla anterior en lugar de los de antes.
+
+Así, cada exceso va donde iba: al balance del día si el contrato es de balance diario y a la bolsa de horas si es de bolsa.
+
+### Lo que cambia aunque no califiques
+
+Estas mejoras son para todas las empresas que gestionan horas extra, activen o no la calificación:
+
+- **Cada hora extra validada guarda su destino**: Pago o Descanso, según el contrato del día. Las horas extra que ya estaban validadas recibieron el suyo automáticamente al actualizar.
+- **El pago y la bolsa siguen al destino**, no al contrato. Si a un empleado con bolsa de horas se le valida un exceso como **Pago**, ese exceso se paga en el balance, y al revés.
+- **Si el día ya tiene balance**, al validar o desvalidar un pago el balance de ese día se vuelve a generar solo. Si ese balance ya está en una nómina, la aplicación no deja hacer el cambio.
+- **Solo se edita o se borra lo pendiente.** Una línea ya validada o no reconocida no se abre para editar: primero hay que desvalidarla.
+- **La lista enseña más datos**: el turno y lo fichado de cada día, el tiempo en horas y minutos ("1h 38m"), el estado con su destino, quién lo decidió y cuándo, los totales de lo filtrado y el historial de cambios de cada línea. Ver [La lista de gestión de horas extras](#la-lista-de-gestion-de-horas-extras).
+- **Cada responsable trabaja con su control de acceso.** Gestionan las horas extra los roles de administración, de Recursos Humanos y de Manager, y en la lista solo salen los empleados que cada uno puede ver. Ver [Quién puede calificar](#quien-puede-calificar).
+- **Incidencias del tope.** Si el convenio tiene **Máximo de horas extras anuales** o **Máximo de horas extras mensuales**, la jornada del día en que se pasa del tope lleva una incidencia, y al validar por encima del tope sale un aviso. No bloquean nada. Ver [Incidencias del exceso y del tope](#incidencias-del-exceso-y-del-tope).
+- **Lo que ve el empleado.** Ve sus horas extra en su Área personal, y en **Totales** de su jornada lo pendiente y lo no reconocido salen aparte de las horas ordinarias. Ver [Lo que ve el empleado](#lo-que-ve-el-empleado).
+- **Resumen mensual de horas extra.** El empleado y RRHH pueden sacar el resumen del mes que pide el art. 35.5 del Estatuto de los Trabajadores. Ver [Resumen mensual de horas extra](#resumen-mensual-de-horas-extra).
+
+Lo demás de este artículo (la nómina que espera, el margen de la incidencia del turno, el tiempo a compensar y los contadores del turno) solo se aplica a los convenios que califican.
 
 ## Conceptos
 
@@ -118,9 +149,7 @@ La calificación se activa por convenio colectivo, en `Mantenimiento > Contratos
 | --- | --- |
 | Calificar el exceso | Si está marcado, el exceso de los empleados de este convenio nace pendiente de calificar. Si no, todo funciona como hasta ahora. |
 | Contador del tiempo a compensar | Tipo de contador de horas al que van los excesos calificados **A compensar**. Sin él, la aplicación no deja calificar nada como "a compensar" para este convenio. |
-| Máximo de horas extras mensuales | Límite mensual de horas extra pactado en el convenio (opcional). |
-
-<!-- TODO:pendiente: cuando esté el aviso de límite mensual de horas extra (incidencia 36), explicar aquí qué hace "Máximo de horas extras mensuales". -->
+| Máximo de horas extras mensuales | Límite mensual de horas extra pactado en el convenio (opcional). Al pasarlo, la jornada lleva la incidencia **Exceso horas extra mensuales**; ver [Incidencias del exceso y del tope](#incidencias-del-exceso-y-del-tope). Funciona también en los convenios que no califican. |
 
 !!! warning "A quién afecta"
     La calificación se aplica a los empleados que tienen, en el contrato de ese día:
@@ -202,7 +231,7 @@ Al entrar, la lista se abre con el preajuste **Pendientes**, de lo más reciente
 | Columna | Qué enseña |
 | --- | --- |
 | Empleado | El empleado y, debajo, la gestión de horas extras de su contrato (balance diario o bolsa de horas). Si el exceso lo solicitó alguien, también quién. |
-| Día | La fecha, con el día de la semana, y debajo el tipo de registro. |
+| Día | La fecha, con el día de la semana, y debajo el tipo de registro. Si el día tiene más de una línea (por ejemplo, porque se repartió), también **Línea 1**, **Línea 2**... |
 | Turno / Fichado | El horario del turno de ese día, con su alias, y la primera entrada y la última salida que se ficharon. |
 | Exceso | El tiempo real del exceso y si es hora extra o complementaria. Debajo, el tiempo computado con el factor de la regla y la regla aplicada. |
 | Estado | El estado y, debajo, la calificación: el destino, el motivo si no se reconoce o, si está pendiente, el destino del contrato entre paréntesis. Después, la fecha de la decisión y quién la tomó. El icono de información enseña el comentario. |
@@ -246,6 +275,8 @@ Califica de una vez todos los excesos pendientes que marques, con el mismo desti
 3. Confirma. Por ejemplo, con **Pago** la aplicación pregunta "¿Calificar como pago las horas extra pendientes seleccionadas?".
 
 Los excesos pasan a **Validado** y debajo del estado aparece el destino, con la fecha y quién lo calificó. Solo se califica lo pendiente (**Generado** o **Solicitado**); lo que ya estaba calificado no cambia. Para cambiar un destino, primero hay que desvalidar.
+
+Si con lo que acabas de calificar algún empleado pasa del tope de horas extra de su convenio, la calificación se hace igual y después sale el aviso **Tope de horas extra superado**, con una línea por empleado, por ejemplo "Laura Martín Ruiz: 15h 45m en 10/2026 (tope 14h 0m)". Lo mismo pasa con **Repartir**. Ver [Incidencias del exceso y del tope](#incidencias-del-exceso-y-del-tope).
 
 **Destino del contrato** es la forma rápida de aceptar lo que marca el contrato, el destino que se ve en gris entre paréntesis mientras el exceso está pendiente: **Pago** si el contrato es de balance diario y **Descanso** si es de bolsa de horas. Hace lo que antes hacía **Validar**.
 
@@ -397,6 +428,76 @@ Al pulsar `Acciones > Calcular` en `Ejecución de nómina`, sale el aviso **No s
 
 Las nóminas complementarias tampoco se generan con excesos pendientes.
 
+## Incidencias del exceso y del tope
+
+Tres incidencias de la jornada avisan del exceso y del tope de horas extra. Se ven en el bloque **Incidencias** de la ficha del día, y cómo se resolvió cada una, en **Histórico de incidencias**. Ninguna bloquea la validación de la jornada.
+
+| Incidencia | Cuándo sale | Cómo se resuelve |
+| --- | --- | --- |
+| Superadas horas del turno | El empleado trabajó más de lo que marca su turno. | Con el convenio calificando, sola: ver abajo. Si no, a mano, como siempre. |
+| Exceso horas extra anuales (convenio) | El día en que las horas extra del año pasan del **Máximo de horas extras anuales** del convenio. | Sola, cuando deja de darse. |
+| Exceso horas extra mensuales | El día en que las horas extra del mes pasan del **Máximo de horas extras mensuales** del convenio. | Sola, cuando deja de darse. |
+
+### Superadas horas del turno
+
+En los convenios que califican, esta incidencia cambia en dos cosas:
+
+- **Tiene margen.** Solo sale si el exceso del día llega a los **Minutos mínimos para activar** del convenio, el mismo umbral a partir del cual nace el registro de horas extra. Con 0, sale con cualquier minuto, como antes.
+- **Se resuelve al calificar.** Cuando ya no queda ninguna línea pendiente en el día, la incidencia pasa a resuelta, con el tipo de resolución **Exceso calificado**, quien calificó como autor y la fecha. Si después se desvalida alguna línea del día o se deshace la validación de la jornada, vuelve a pendiente.
+
+Las que se resolvieron a mano (justificadas, ignoradas o resueltas) no cambian. En los convenios que no califican, la incidencia funciona como siempre: sale con cualquier minuto de exceso y se resuelve a mano.
+
+### Tope anual y mensual de horas extra
+
+Las incidencias del tope salen en todos los convenios que tienen **Máximo de horas extras anuales** o **Máximo de horas extras mensuales**, califiquen o no. Sin máximo, no se evalúan.
+
+- **Qué cuenta:** las horas extra validadas como **Pago** o **Descanso**, en horas reales (sin el factor de la regla), del año natural o del mes. No cuentan lo **A compensar**, lo no reconocido, lo anulado, lo pendiente ni las horas complementarias del tiempo parcial.
+- **Qué día sale:** solo el día en que el acumulado pasa del tope, no todos los siguientes. Si después se valida un día anterior y el tope se pasa antes, la incidencia se mueve a ese día.
+- **Cuándo desaparece:** se resuelve sola cuando deja de darse; por ejemplo, si se desvalida una línea y el empleado baja del tope. Una incidencia que se resolvió a mano no vuelve a abrirse.
+
+Si una calificación hace pasar a alguien del tope, se hace igual y sale el aviso **Tope de horas extra superado** (ver [Calificar como](#calificar-como)).
+
+!!! note "Control anual"
+    El tope anual es el mismo que usa el **Control anual** de horas extra. Antes solo se veía allí; ahora también avisa en la jornada.
+
+## Lo que ve el empleado
+
+El empleado ve sus horas extra y cómo se calificó cada una, pero no puede calificar nada. Lo ve en todos los convenios, califiquen o no.
+
+- **En su Área personal**, en **Horas extra**, detrás de **Nómina y ajustes**: sus líneas de exceso agrupadas por mes, de lo más reciente a lo más antiguo. En la cabecera de cada mes salen los totales (horas extra, horas complementarias, a compensar, no reconocido y pendiente de calificar; solo los que tienen algo) y el enlace **Resumen mensual**. Cada línea enseña el día, el turno y lo fichado, el tiempo y la calificación, con quién la decidió y cuándo. Pulsando una línea se abre el día.
+- **En la ficha del día**, el bloque **Tiempo extra** con las mismas líneas, en solo lectura: sin **Historial** ni **Calificar**.
+- **En Totales de su jornada laboral**, las casillas **Pendiente de calificar** y **No reconocido**, cuando las hay. **Ordinarias** ya no cuenta ese tiempo: entre todas las casillas suman lo fichado.
+
+De cada línea ve si está **Pendiente de calificar**, si es **Pago**, **Descanso** o **A compensar**, o si está **No reconocido**, con el motivo y el comentario. No ve el destino por defecto del contrato ni el historial de cambios.
+
+!!! note "Pendiente en los convenios que no califican"
+    En un convenio que no califica, **Pendiente de calificar** es lo que todavía no se ha validado: por ejemplo, el exceso de un contrato de bolsa de horas sin validación automática, o las horas extra solicitadas.
+
+<!-- TODO:captura: calificacion-del-exceso-area-personal.png · Área personal > Horas extra de un empleado, con la cabecera de un mes (totales y "Resumen mensual") y líneas en Pago, Descanso, No reconocido y Pendiente de calificar -->
+
+## Resumen mensual de horas extra
+
+El art. 35.5 del Estatuto de los Trabajadores obliga a registrar las horas extra día a día, totalizarlas en el periodo de pago y dar copia del resumen al trabajador. El **Resumen mensual de horas extra** es ese resumen, en PDF, con una sección por empleado:
+
+- la empresa con su CIF, el mes y los datos del empleado (nombre, código, contrato y convenio);
+- una fila por día con exceso: el turno, la entrada y la salida reales, el exceso y su calificación (Pago, Descanso, A compensar, No reconocido o Pendiente), en horas reales;
+- el total del mes. **Horas extraordinarias** son Pago más Descanso; lo demás es informativo. Las horas complementarias del tiempo parcial van en su propio total;
+- lo no reconocido, con su motivo y su comentario;
+- el acumulado del año frente al **Máximo de horas extras anuales** del convenio;
+- las firmas del trabajador y de la empresa.
+
+Las líneas anuladas no salen. Si en el mes no hay exceso, sale el mensaje "No hay horas extra en el mes seleccionado.".
+
+Quién lo saca y dónde:
+
+| Quién | Dónde | Qué sale |
+| --- | --- | --- |
+| El empleado | `Área personal > Horas extra`, enlace **Resumen mensual** de cada mes, o `Informes > Resumen mensual de horas extra` en su jornada laboral | Su resumen. Nunca el de otro empleado. |
+| Administración y Recursos Humanos | `Empleados > Informes > Horas extra y banco de horas > Resumen mensual de horas extra`, eligiendo el **Periodo** | Un PDF con los empleados marcados que tienen exceso ese mes, solo los de su control de acceso. |
+| Administración, Recursos Humanos y Manager | `Informes > Resumen mensual de horas extra` en la jornada laboral de un empleado | El resumen de ese empleado, del mes del filtro, si está en su control de acceso. |
+
+<!-- TODO:captura: calificacion-del-exceso-resumen-mensual.png · PDF "Resumen mensual de horas extraordinarias · art. 35.5 ET" de un empleado, con la tabla de días, los totales y el acumulado del año -->
+
 ## Trazabilidad
 
 Cada decisión queda guardada en el historial del exceso:
@@ -432,8 +533,7 @@ La primera fila de cada línea es su nacimiento: cuándo se calculó, se dio de 
 - **Lo a compensar no es hora extra.** No cuenta en el tope anual de horas extra, ni en las horas extra del **Libro de Registro de Horas de Trabajo**, del Excel **Horas trabajadas y extras**, de los **Totales** de la pantalla de fichajes o de la gestión diaria, ni genera el plus de horas extra de la nómina.
 - **Lo no reconocido y lo anulado** no cuentan en ningún recuento de horas extra.
 - **Lo pendiente** sale como pendiente en el Excel **Horas trabajadas y extras**, separado de lo validado.
-
-<!-- TODO:pendiente: cuando los informes desglosen por destino (pagadas, con descanso, a compensar, no reconocidas y pendientes), describirlo aquí. -->
+- **El desglose por calificación** (Pago, Descanso, A compensar, No reconocido y Pendiente) de cada empleado y mes está en el [Resumen mensual de horas extra](#resumen-mensual-de-horas-extra). El Excel **Registro de horas extras** lista cada línea con su estado.
 
 ## Casos de uso
 
@@ -463,13 +563,29 @@ Si el día todavía no está en una nómina, usa **Desvalidar** y vuelve a calif
 
 ### Una empresa que no quiere calificar
 
-No actives **Calificar el exceso** en el convenio. Todo sigue funcionando como hasta ahora: el exceso nace validado o pendiente según la validación automática y el contrato, y va al balance o a la bolsa según el contrato.
+No actives **Calificar el exceso** en el convenio. El exceso sigue funcionando como hasta ahora: nace validado o pendiente según la validación automática y el contrato, y va al balance o a la bolsa según el contrato. En **Gestión de horas extras**, usa **Destino del contrato** donde antes usabas **Validar** y **No reconocer** donde antes usabas **Rechazar** (ver [A qué equivale cada botón de antes](#a-que-equivale-cada-boton-de-antes)).
 
 ## Preguntas frecuentes
 
 ### ¿Calificar cambia los fichajes?
 
 No. Los fichajes y las horas trabajadas del día no cambian. Calificar solo decide qué es el exceso y a dónde va (por ejemplo, si se paga en el balance del día).
+
+### ¿Puedo seguir trabajando como antes de la calificación?
+
+Sí. Deja los convenios sin **Calificar el exceso** y la validación automática como la tenías, y en **Gestión de horas extras** usa los botones nuevos que equivalen a los de antes. Los pasos están en [Qué hacer para trabajar como hasta ahora](#que-hacer-para-trabajar-como-hasta-ahora).
+
+### ¿Dónde están "Validar" y "Rechazar"?
+
+**Validar** es ahora `Acciones > Calificar como > Destino del contrato`, y hace lo mismo. **Rechazar** es `Acciones > No reconocer`, que pide un motivo; si ninguno encaja, usa **Otro** con un comentario. Ver [A qué equivale cada botón de antes](#a-que-equivale-cada-boton-de-antes).
+
+### ¿Por qué sale una incidencia de tope si no califico?
+
+Porque el convenio tiene **Máximo de horas extras anuales** o **Máximo de horas extras mensuales**, y las incidencias del tope salen en todos los convenios que tienen máximo, califiquen o no. Son un aviso y no bloquean nada. Si el convenio no tiene un tope pactado, deja esos campos vacíos.
+
+### ¿Dónde ve el empleado sus horas extra?
+
+En su Área personal, en **Horas extra**, y en el bloque **Tiempo extra** de cada día. También puede descargar su resumen mensual. Ver [Lo que ve el empleado](#lo-que-ve-el-empleado).
 
 ### ¿Qué pasa con las horas extra que ya estaban validadas antes de activar la calificación?
 
