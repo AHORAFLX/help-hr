@@ -2698,6 +2698,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#obsoleto" class="md-nav__link">
+    <span class="md-ellipsis">
+      Obsoleto
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2794,6 +2803,37 @@
 <li><strong>Ausencias:</strong> Consulta con el asistente las vacaciones y los permisos de tu equipo y de las personas a tu cargo.</li>
 <li><strong>WebAPI:</strong> La documentación de la Web API incluye información sobre ausencias no planificadas y parámetros de MCP.</li>
 <li><strong>WebAPI:</strong> Los asistentes de IA pueden identificar quién tenía que fichar y no lo hizo.</li>
+<li><strong>Ausencias:</strong> Puedes modificar las vacaciones y ausencias directamente desde su ficha.</li>
+<li><strong>Ausencias:</strong> Puedes definir si el cómputo de cada tipo de permiso incluye fines de semana y festivos.</li>
+<li><strong>Contratos:</strong> Puedes finalizar contratos LITE desde la lista o la ficha y bloquear a la vez al empleado y a sus usuarios.</li>
+<li><strong>Contratos:</strong> Puedes cambiar la oficina de un contrato desde una fecha y consultar el historial de oficinas.</li>
+<li><strong>Empleados:</strong> La página del código QR y el correo que lo incluye ofrecen acceso directo a Google Play y App Store.</li>
+<li><strong>Empleados:</strong> La lista de empleados de LITE permite bloquear los usuarios asociados a empleados bloqueados.</li>
+<li><strong>Empleados:</strong> Puedes solicitar confirmación de lectura de documentos personales y consultar el estado de cada empleado.</li>
+<li><strong>Fichajes:</strong> Consulta y descarga el resumen mensual de horas extra, con información de su calificación y avisos actualizados sobre excesos y topes.</li>
+<li><strong>Fichajes:</strong> La app valida los permisos, la IP y la secuencia al registrar fichajes, y permite consultar incidencias de empleados.</li>
+<li><strong>Fichajes:</strong> El resumen mensual identifica los días en que la salida se ha generado automáticamente.</li>
+<li><strong>Herramientas internas:</strong> El asistente de datos de prueba genera más contenidos y evita crear fichajes posteriores a la hora de ejecución.</li>
+<li><strong>Informes:</strong> Consulta las horas extra en un resumen PDF que admite nombres y convenios largos.</li>
+<li><strong>Inicio de sesión:</strong> Accede a la aplicación con un código QR recibido al confirmar tu email, con mayor seguridad y sin depender de terminales Kapri.</li>
+<li><strong>Jornadas:</strong> Gestiona los excesos de jornada desde una lista y clasifícalos por convenio antes de calcular la nómina.</li>
+<li><strong>Noticias:</strong> Al leer un mensaje en la aplicación, su notificación también queda marcada como leída.</li>
+<li><strong>Notificaciones:</strong> Las notificaciones de solicitudes aceptadas ahora llevan a la vista de la solicitud.</li>
+<li><strong>Notificaciones:</strong> La aplicación incorpora notificaciones push para dispositivos.</li>
+<li><strong>Nóminas:</strong> Los nuevos ajustes de nómina y los periodos de turno proponen la fecha correcta.</li>
+<li><strong>Plataforma:</strong> La base de datos de Sebastian HR vuelve a ser compatible con SQL Server 2016.</li>
+<li><strong>Plataforma:</strong> La página de mantenimiento ofrece temas y juegos estacionales en el idioma del usuario, con opciones para que los administradores configuren las temporadas.</li>
+<li><strong>WebAPI:</strong> Puedes consultar el listado actualizado de la WebAPI y su colección de Postman.</li>
+<li><strong>WebAPI:</strong> La API permite buscar clientes por subcadena, sin distinguir mayúsculas ni tildes.</li>
+<li><strong>WebAPI:</strong> La WebAPI aplica las reglas de los formularios al crear y actualizar gastos.</li>
+<li><strong>WebAPI:</strong> La WebAPI devuelve una respuesta negativa cuando Sebastian HR está en mantenimiento.</li>
+<li><strong>WebAPI:</strong> Puedes adjuntar documentos a las ausencias y consultar parte de su configuración mediante la WebAPI.</li>
+<li><strong>WebAPI:</strong> La WebAPI permite añadir imágenes al crear o actualizar noticias y sugerencias.</li>
+<li><strong>WebAPI:</strong> La WebAPI permite consultar el cumplimiento de las reglas de teletrabajo por empleado y mes.</li>
+<li><strong>WebAPI:</strong> El resumen anual de jornada de la WebAPI ofrece los mismos datos que el de Sebastian HR.</li>
+<li><strong>WebAPI:</strong> Al insertar fichajes mediante la WebAPI, el servidor se encarga de cancelar la operación cuando corresponde.</li>
+<li><strong>WebAPI:</strong> La WebAPI permite consultar qué opciones están disponibles para la aplicación.</li>
+<li><strong>WebAPI:</strong> La WebAPI permite gestionar usuarios de puntos de acceso con permisos limitados.</li>
 </ul>
 <h2 id="correcciones">Correcciones<a class="headerlink" href="#correcciones" title="Permanent link">¶</a></h2>
 <details class="note">
@@ -2815,8 +2855,93 @@
 <li><strong>Fichajes:</strong> Los fichajes de entrada anteriores al turno y fuera de la tolerancia ya no se redondean al cuarto superior cuando corresponde aplicar el redondeo del turno.</li>
 <li><strong>Fichajes:</strong> Puedes enviar a la bolsa las horas extra validadas aunque el convenio no las calcule.</li>
 <li><strong>Informes:</strong> Los informes cuentan solo las horas extra validadas y muestran las horas fichadas reales.</li>
+<li><strong>Aprobaciones:</strong> Al aprobar cambios personales, solo se actualizan los campos solicitados; además, se mantienen las validaciones de ausencias y se aclara el arrastre de vacaciones.</li>
+<li><strong>Aprobaciones:</strong> La gestión masiva omite las solicitudes que no te corresponde validar, en lugar de aceptarlas o dejarlas sin validador.</li>
+<li><strong>Aprobaciones:</strong> Las solicitudes se asignan correctamente a responsables de departamento, supervisores y líderes de grupo.</li>
+<li><strong>Aprobaciones:</strong> Las solicitudes genéricas admiten tipos identificados mediante texto.</li>
+<li><strong>Aprobaciones:</strong> Puedes aprobar una modificación de fichaje aunque no hayas cambiado la hora.</li>
+<li><strong>Aprobaciones:</strong> Las solicitudes se aprueban automáticamente si el paso no tiene ningún validador asignado.</li>
+<li><strong>Ausencias:</strong> Los empleados solo pueden solicitar cancelaciones de ausencias en su propio nombre.</li>
+<li><strong>Ausencias:</strong> Al eliminar una solicitud o días de ausencia, también se eliminan sus documentos adjuntos.</li>
+<li><strong>Ausencias:</strong> Las opciones para registrar ausencias no planificadas y generar fichajes relacionados quedan limitadas a los gestores.</li>
+<li><strong>Ausencias:</strong> Un justificante adjunto a un día basta para aprobar una solicitud de ausencia de varios días.</li>
+<li><strong>Ausencias:</strong> Al borrar una solicitud de vacaciones se comprueban todos sus días y se respeta la opción de no limitar días pasados.</li>
+<li><strong>Ausencias:</strong> La primera compensación del año ya tiene en cuenta el saldo de la bolsa de horas.</li>
+<li><strong>Ausencias:</strong> El derecho anual de vacaciones ya no suma días duplicados cuando coinciden dos contratos.</li>
+<li><strong>Contratos:</strong> Los avisos al cerrar contratos PRO o bloquear usuarios reflejan correctamente si la operación se ha realizado.</li>
+<li><strong>Contratos:</strong> Los contratos discontinuos con varios periodos muestran los datos correctos para cada fecha.</li>
+<li><strong>Despliegue:</strong> La actualización ya no se detiene por un error en el registro del proceso de generación de QR.</li>
+<li><strong>Empleados:</strong> Las sugerencias de nombre de usuario funcionan también con SQL Server 2016.</li>
+<li><strong>Empleados:</strong> Al editar un contrato, la fecha de fin se conserva y el empleado no permanece activo por error.</li>
+<li><strong>Empleados:</strong> Un control de acceso deshabilitado ya no oculta empleados a responsables ni a usuarios de RR. HH.</li>
+<li><strong>Empleados:</strong> En caso de empate, se da prioridad al contrato más antiguo.</li>
+<li><strong>Fichajes:</strong> El acceso al Libro de Registro de Jornada se limita a los registros propios o de las personas que gestiona cada responsable.</li>
+<li><strong>Fichajes:</strong> Puedes cambiar la fecha de los fichajes seleccionados desde la lista.</li>
+<li><strong>Fichajes:</strong> El aviso de fichaje no guardado abre los fichajes del mes correspondiente al empleado.</li>
+<li><strong>Fichajes:</strong> El recuadro para fichar del inicio deja de recargarse repetidamente al recibir avisos.</li>
+<li><strong>Fichajes:</strong> La restricción por IP al fichar comprueba la IP real del empleado y valida las direcciones y rangos configurados.</li>
+<li><strong>Fichajes:</strong> Los fichajes de madrugada y los turnos que cruzan la medianoche contabilizan correctamente las horas nocturnas.</li>
+<li><strong>Fichajes:</strong> Las reglas de localización requerida o desactivada se aplican correctamente al fichar.</li>
+<li><strong>Fichajes:</strong> Los fichajes nuevos en una jornada consolidada reciben el turno que les corresponde.</li>
+<li><strong>Fichajes:</strong> Los pares de fichajes y el balance tienen en cuenta correctamente el destajo.</li>
+<li><strong>Fichajes:</strong> Al mover un fichaje a otro día, se le asigna el turno correspondiente a la nueva fecha.</li>
+<li><strong>Fichajes:</strong> La carga masiva avisa si incluye fichajes de empleados inexistentes y guarda la misma información que un fichaje individual.</li>
+<li><strong>Fichajes:</strong> Los fichajes movidos manualmente a otra jornada ya no vuelven a la anterior al registrar otro fichaje.</li>
+<li><strong>Fichajes:</strong> Los fichajes simultáneos de empleados distintos ya no se pierden por bloqueos.</li>
+<li><strong>Fichajes:</strong> Los fichajes ya no se pierden por valores vacíos o decimales con coma en los ajustes de jornada.</li>
+<li><strong>Gastos:</strong> Las líneas de gasto respetan las reglas del tipo de gasto y kilometraje y pernocta solo admiten «Sin pago».</li>
+<li><strong>Gastos:</strong> Al eliminar un recibo, también se eliminan sus documentos asociados.</li>
+<li><strong>Importación:</strong> La importación de empleados desde Excel interpreta correctamente las fechas de nacimiento.</li>
+<li><strong>Importación:</strong> La importación de contratos desde Excel interpreta correctamente la fecha de inicio y avisa si está vacía o no es válida.</li>
+<li><strong>Importación:</strong> La importación de fichajes desde Excel conserva los registros ignorados e interpreta correctamente las fechas en formato ISO.</li>
+<li><strong>Informes:</strong> El Libro de Registro de Jornada muestra correctamente los nombres largos.</li>
+<li><strong>Informes:</strong> Los informes de incumplimiento de localización solicitan el mes antes de generarse.</li>
+<li><strong>Informes:</strong> El pulso de clima muestra las semanas ISO correctas y la validación de documentos reconoce los NIE con X, Y o Z.</li>
+<li><strong>Integraciones:</strong> Los fichajes de Kapri y los correos de aprobación gestionan correctamente identificadores y motivos con comillas.</li>
+<li><strong>Jornadas:</strong> El recálculo de guardias incluye los periodos de contratos discontinuos que empiezan y terminan dentro del intervalo.</li>
+<li><strong>Jornadas:</strong> El límite semanal de incidencias se calcula de lunes a domingo, también en las semanas que cruzan de año.</li>
+<li><strong>Jornadas:</strong> La generación y el recálculo de jornadas funcionan correctamente con varios contratos o cambios de horario.</li>
+<li><strong>Jornadas:</strong> El cálculo de horas extra fuera del turno respeta el mínimo de minutos por tramo y la exclusión de tramos ajenos al turno.</li>
+<li><strong>Jornadas:</strong> Los días de standby se pueden validar aunque no tengan fichajes.</li>
+<li><strong>Jornadas:</strong> Al deshacer la validación de una jornada, las solicitudes de horas extra vuelven al estado solicitado.</li>
+<li><strong>Jornadas:</strong> Las solicitudes de horas extra pendientes, rechazadas o anuladas ya no se incluyen en el balance.</li>
+<li><strong>Jornadas:</strong> El traspaso de saldo de un contador ya no permite importes negativos.</li>
+<li><strong>Jornadas:</strong> Deshacer una bolsa de horas conserva los días y las horas, y evita liquidarla dos veces.</li>
+<li><strong>Jornadas:</strong> Las horas planificadas y teóricas ya no pueden resultar negativas por exceso de ausencias.</li>
+<li><strong>Jornadas:</strong> Se calculan correctamente las horas nocturnas cuando un par de fichajes abarca toda la franja nocturna.</li>
+<li><strong>Navegación:</strong> Se corrigen las traducciones de varias pantallas, incluidos los informes Excel de fichajes y el menú de mantenimiento.</li>
+<li><strong>Notificaciones:</strong> El envío de notificaciones llega ahora a todos los responsables indicados.</li>
+<li><strong>Nóminas:</strong> La limpieza de nóminas conserva los datos existentes y las columnas de corrección.</li>
+<li><strong>Nóminas:</strong> El balance mensual y la compensación de bolsas procesan correctamente los días y las descripciones.</li>
+<li><strong>Nóminas:</strong> Los cálculos de embargos y finiquitos tienen en cuenta los contratos, la vigencia y los periodos aplicables.</li>
+<li><strong>Nóminas:</strong> Las horas extra descuentan el destajo y el selector de nómina solo ofrece el tipo ordinario.</li>
+<li><strong>Nóminas:</strong> Los suplementos condicionales ya no incluyen horas extra rechazadas o anuladas.</li>
+<li><strong>Nóminas:</strong> El precio de las horas conserva el valor del contrato o del puesto si la categoría no tiene un coste configurado.</li>
+<li><strong>Nóminas:</strong> El balance calcula correctamente el importe de las horas extra, también en jornadas parciales.</li>
+<li><strong>Nóminas:</strong> Los días validados sin contrato solo pasan a balanceados si tienen una fila de balance.</li>
+<li><strong>Nóminas:</strong> El balance valora también las ausencias computables de día completo.</li>
+<li><strong>Planificación:</strong> Al cambiar el horario de un día, se aplican los descansos elegidos en el diálogo.</li>
+<li><strong>Planificación:</strong> Los días sin tramo de un turno de grupo se reconocen como días libres.</li>
+<li><strong>Planificación:</strong> Los días especiales de un turno cuentan aunque no tengan un tramo semanal definido.</li>
+<li><strong>Planificación:</strong> Los turnos y las reglas ya no se desplazan de día cuando cambia el idioma del sistema.</li>
+<li><strong>Planificación:</strong> Las reglas de horario que cruzan la medianoche ahora terminan al día siguiente.</li>
+<li><strong>Plataforma:</strong> Se corrige la inicialización de contadores creados manualmente.</li>
+<li><strong>Plataforma:</strong> El título «Configuration» de los módulos ya aparece traducido al catalán, francés e italiano.</li>
+<li><strong>Plataforma:</strong> Los textos traducidos vuelven a mostrar correctamente los acentos y los signos.</li>
+<li><strong>Plataforma:</strong> Las listas de días admiten periodos más largos y unas coordenadas sin coma ya no provocan un error en la vista.</li>
+<li><strong>Seguridad:</strong> Los empleados solo pueden consultar sus propias bolsas de horas y horas extras; RR. HH. y responsables conservan las acciones de gestión.</li>
+<li><strong>Seguridad:</strong> La gestión de usuarios queda limitada a RR. HH. y administradores, que no pueden modificar cuentas administradoras.</li>
+<li><strong>WebAPI:</strong> Se abren los incrementos por atributo de un coste de categoría y la WebAPI devuelve los recuentos correctos.</li>
+<li><strong>WebAPI:</strong> El asistente solo muestra las vacaciones de equipos privados a su responsable.</li>
+<li><strong>WebAPI:</strong> La WebAPI puede consultar el control anual de incumplimientos de ubicación en SQL Server 2016.</li>
 </ul>
 </details>
+<h2 id="obsoleto">Obsoleto<a class="headerlink" href="#obsoleto" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Fichajes:</strong> Se retira el botón «Recalcular precios», que ya no estaba disponible.</li>
+<li><strong>Navegación:</strong> Se eliminan pantallas y vistas que ya no se utilizan.</li>
+<li><strong>Nóminas:</strong> Se retira del balance el botón «Modificación masiva de horas».</li>
+</ul>
 
 
 
@@ -3004,6 +3129,15 @@
   <a href="#correcciones" class="md-nav__link">
     <span class="md-ellipsis">
       Correcciones
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#obsoleto" class="md-nav__link">
+    <span class="md-ellipsis">
+      Obsoleto
     </span>
   </a>
   
